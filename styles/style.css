@@ -1,12 +1,20 @@
 
 /* =========================
-   CONFIGURAÇÃO GERAL
+    CONFIGURAÇÃO GERAL
 ========================= */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section, footer {
+    scroll-margin-top: 120px;
 }
 
 body {
@@ -17,13 +25,19 @@ body {
 
 
 /* =========================
-   CABEÇALHO
+    CABEÇALHO
 ========================= */
 
 header {
     background: #080808;
     padding: 15px 30px;
     border-bottom: 2px solid red;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
 }
 
 nav {
@@ -54,35 +68,42 @@ nav a {
 nav a:hover {
     color: #ff2020;
     text-shadow: 0 0 5px red,
-                 0 0 10px red,
-                 0 0 20px red;
+                0 0 10px red,
+                0 0 20px red;
 }
 
 
 /* =========================
-   CONTEÚDO PRINCIPAL
+    CONTEÚDO PRINCIPAL
 ========================= */
 
 main {
-    padding: 50px 20px;
+    padding: 140px 20px 50px;
+}
+
+main > h2 {
+    text-align: center;
+    color: #ff3030;
+    font-size: 32px;
+    margin-bottom: 30px;
 }
 
 
 /* =========================
-   CAIXA DE ANIMES
+    CAIXA DE ANIMES
 ========================= */
 
 .caixa-animes {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 35px;
-    padding: 30px;
+    gap: 40px;
+    padding: 20px;
 }
 
 
 /* =========================
-   CARDS
+    CARDS
 ========================= */
 
 .caixa-animes section {
@@ -107,7 +128,7 @@ main {
 
 
 /* =========================
-   IMAGENS
+    IMAGENS
 ========================= */
 
 .caixa-animes section img {
@@ -125,7 +146,7 @@ main {
 
 
 /* =========================
-   TÍTULOS
+    TÍTULOS
 ========================= */
 
 .caixa-animes section h2 {
@@ -144,7 +165,7 @@ main {
 
 
 /* =========================
-   DESCRIÇÕES
+    DESCRIÇÕES
 ========================= */
 
 .caixa-animes section p {
@@ -168,7 +189,7 @@ main {
 
 
 /* =========================
-   EFEITOS DOS CARDS
+    EFEITOS DOS CARDS
 ========================= */
 
 .caixa-animes section:hover {
@@ -189,7 +210,7 @@ main {
 
 
 /* =========================
-   ANIMAÇÃO DAS IMAGENS
+    ANIMAÇÃO DAS IMAGENS
 ========================= */
 
 @keyframes flutuar {
@@ -206,26 +227,75 @@ main {
 
 
 /* =========================
-   RODAPÉ
+    RODAPE DO SITE
 ========================= */
-
 footer {
     background: #080808;
-
-    padding: 30px;
-
-    border-top: 2px solid red;
-
+    border-top: 2px solid #ff2020;
+    padding: 35px 20px 15px;
     text-align: center;
+}
+
+/* CONTEÚDO */
+.footer-conteudo h2 {
+    color: #ff3030;
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+.footer-conteudo p {
     color: #aaa;
+    margin-bottom: 20px;
+}
+
+/* LINKS */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff3030;
+    text-shadow: 0 0 10px red;
+}
+
+/* DIREITOS */
+.footer-direitos {
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
+
+.footer-direitos p {
+    color: #777;
+    font-size: 13px;
+    margin: 5px;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 15px;
+    }
 }
 
 
+
 /* =========================
-   RESPONSIVIDADE
+    RESPONSIVIDADE
 ========================= */
 
-@media (max-width: 750px) {
+@media (max-width: 600px) {
 
     header {
         padding: 20px;
