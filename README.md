@@ -1,2 +1,2 @@
-## Duplas - EliardoKaique && ryan rodrigues
+## Duplas - Eliardo Kaique C. Melo && ryan rodrigues
 

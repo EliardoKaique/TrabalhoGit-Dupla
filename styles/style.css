@@ -1,57 +1,282 @@
 
-body {
+/* =========================
+   CONFIGURAÇÃO GERAL
+========================= */
+
+* {
     margin: 0;
-    font-family: Arial;
-    background-color: #eee;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #080808, #1c1010, #080808);
+    color: white;
 }
 
 
+/* =========================
+   CABEÇALHO
+========================= */
 
-/* Cabeçalho */
 header {
-    background-color: black;
-    padding: 20px;
+    background: #080808;
+    padding: 15px 30px;
+    border-bottom: 2px solid red;
 }
 
-/* Menu */
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
+nav img {
+    width: 70px;
+    height: auto;
+}
+
 nav ul {
     display: flex;
     list-style: none;
-    gap: 20px;
+    gap: 30px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
     transition: 0.3s;
 }
 
 nav a:hover {
-    color: red;
+    color: #ff2020;
     text-shadow: 0 0 5px red,
-                0 0 10px red,
-                0 0 20px red;
-}
-nav img {
-    width: 80px;
-    height: auto;
-}
-/* Conteúdo */
-main {
-    padding: 20px;
-    min-height: 400px;
+                 0 0 10px red,
+                 0 0 20px red;
 }
 
-/* Rodapé */
-footer {
-    background-color: black;
+
+/* =========================
+   CONTEÚDO PRINCIPAL
+========================= */
+
+main {
+    padding: 50px 20px;
+}
+
+
+/* =========================
+   CAIXA DE ANIMES
+========================= */
+
+.caixa-animes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+    padding: 30px;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.caixa-animes section {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    width: 85%;
+    max-width: 1000px;
+    min-height: 350px;
+    padding: 25px;
+
+    background: linear-gradient(135deg, #202020, #101010);
+
+    border: 1px solid #333;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+
+    transition: 0.3s;
+}
+
+
+/* =========================
+   IMAGENS
+========================= */
+
+.caixa-animes section img {
+    width: 220px;
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 15px #000;
+
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+
+/* =========================
+   TÍTULOS
+========================= */
+
+.caixa-animes section h2 {
+    color: #ff3030;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+
+/* =========================
+   DESCRIÇÕES
+========================= */
+
+.caixa-animes section p {
+    color: #ccc;
+
+    font-size: 16px;
+    line-height: 1.9;
+
+    letter-spacing: 0.4px;
+
+    text-align: justify;
+
+    max-width: 600px;
+}
+
+.caixa-animes section p::first-letter {
+    color: #ff3030;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   EFEITOS DOS CARDS
+========================= */
+
+.caixa-animes section:hover {
+    border-color: red;
+
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+
+    transform: scale(1.02);
+}
+
+.caixa-animes section:hover h2 {
+    text-shadow: 0 0 15px red;
+}
+
+.caixa-animes section:hover p {
     color: white;
+}
+
+
+/* =========================
+   ANIMAÇÃO DAS IMAGENS
+========================= */
+
+@keyframes flutuar {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+    background: #080808;
+
+    padding: 30px;
+
+    border-top: 2px solid red;
+
     text-align: center;
-    padding: 20px;
+    color: #aaa;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+
+    main {
+        padding: 25px 10px;
+    }
+
+    .caixa-animes {
+        padding: 10px;
+        gap: 25px;
+    }
+
+    .caixa-animes section {
+        flex-direction: column;
+
+        width: 100%;
+        min-height: auto;
+
+        padding: 20px;
+        gap: 20px;
+
+        text-align: center;
+    }
+
+    .caixa-animes section img {
+        width: 180px;
+        height: 250px;
+    }
+
+    .caixa-animes section h2 {
+        font-size: 22px;
+    }
+
+    .caixa-animes section p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
 }
