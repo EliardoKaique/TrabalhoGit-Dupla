@@ -1,6 +1,6 @@
 
 /* =========================
-   CONFIGURAÇÃO GERAL
+    CONFIGURAÇÃO GERAL
 ========================= */
 
 * {
@@ -17,7 +17,7 @@ body {
 
 
 /* =========================
-   CABEÇALHO
+    CABEÇALHO
 ========================= */
 
 header {
@@ -54,13 +54,13 @@ nav a {
 nav a:hover {
     color: #ff2020;
     text-shadow: 0 0 5px red,
-                 0 0 10px red,
-                 0 0 20px red;
+                0 0 10px red,
+                0 0 20px red;
 }
 
 
 /* =========================
-   CONTEÚDO PRINCIPAL
+    CONTEÚDO PRINCIPAL
 ========================= */
 
 main {
@@ -69,7 +69,7 @@ main {
 
 
 /* =========================
-   CAIXA DE ANIMES
+    CAIXA DE ANIMES
 ========================= */
 
 .caixa-animes {
@@ -82,7 +82,7 @@ main {
 
 
 /* =========================
-   CARDS
+    CARDS
 ========================= */
 
 .caixa-animes section {
@@ -107,7 +107,7 @@ main {
 
 
 /* =========================
-   IMAGENS
+    IMAGENS
 ========================= */
 
 .caixa-animes section img {
@@ -125,7 +125,7 @@ main {
 
 
 /* =========================
-   TÍTULOS
+    TÍTULOS
 ========================= */
 
 .caixa-animes section h2 {
@@ -144,7 +144,7 @@ main {
 
 
 /* =========================
-   DESCRIÇÕES
+    DESCRIÇÕES
 ========================= */
 
 .caixa-animes section p {
@@ -168,7 +168,7 @@ main {
 
 
 /* =========================
-   EFEITOS DOS CARDS
+    EFEITOS DOS CARDS
 ========================= */
 
 .caixa-animes section:hover {
@@ -189,7 +189,7 @@ main {
 
 
 /* =========================
-   ANIMAÇÃO DAS IMAGENS
+    ANIMAÇÃO DAS IMAGENS
 ========================= */
 
 @keyframes flutuar {
@@ -206,26 +206,75 @@ main {
 
 
 /* =========================
-   RODAPÉ
+    RODAPE DO SITE
 ========================= */
-
 footer {
     background: #080808;
-
-    padding: 30px;
-
-    border-top: 2px solid red;
-
+    border-top: 2px solid #ff2020;
+    padding: 35px 20px 15px;
     text-align: center;
+}
+
+/* CONTEÚDO */
+.footer-conteudo h2 {
+    color: #ff3030;
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+.footer-conteudo p {
     color: #aaa;
+    margin-bottom: 20px;
+}
+
+/* LINKS */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff3030;
+    text-shadow: 0 0 10px red;
+}
+
+/* DIREITOS */
+.footer-direitos {
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
+
+.footer-direitos p {
+    color: #777;
+    font-size: 13px;
+    margin: 5px;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 15px;
+    }
 }
 
 
+
 /* =========================
-   RESPONSIVIDADE
+    RESPONSIVIDADE
 ========================= */
 
-@media (max-width: 750px) {
+@media (max-width: 600px) {
 
     header {
         padding: 20px;
